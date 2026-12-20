@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sequenceDesignerDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="Program_Main">
+  <SequenceDesignerModelMoniker Id="bdb26807-9551-41d9-8a52-fd0ba43a36aa" />
+  <nestedChildShapes>
+    <lifelineShape Id="58e029ee-69d2-41b8-924b-dcaa4843e97f" absoluteBounds="1.025, 1, 0.15, 7" visible="true">
+      <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+      <relativeChildShapes>
+        <dotNetLifelineHeadShape Id="ed373120-b479-4056-a60b-4d6d5999f76b" absoluteBounds="0.59999999999999987, 0.6, 1, 0.4" customColor="184, 204, 215">
+          <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+          <relativeChildShapes />
+        </dotNetLifelineHeadShape>
+        <lifelineHoverShape Id="a1f33643-519b-4f04-9ade-695174205940" absoluteBounds="1.025, 1, 0, 7">
+          <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+        </lifelineHoverShape>
+        <dotNetExecutionSpecificationShape Id="a33b1434-0084-49e9-a578-cec9179bd8cf" absoluteBounds="1.025, 1.3, 0.125, 1.9999999999999998" customColor="184, 204, 215">
+          <behaviorExecutionSpecificationMoniker Id="27d568c2-3c8a-4fe2-b890-3b12d3b40c38" LastKnownName="BehaviorExecutionSpecification" />
+        </dotNetExecutionSpecificationShape>
+        <lostFoundTargetShape Id="d43e24d1-5b21-4cd5-8ac9-9d0db284bf44" absoluteBounds="0, 1.2, 0.2, 0.2" customColor="89, 89, 89">
+          <lostFoundTargetMoniker Id="99f09f26-a44e-415b-b94d-529ee8c25c68" LastKnownName="LostFoundTarget" />
+        </lostFoundTargetShape>
+      </relativeChildShapes>
+    </lifelineShape>
+    <lifelineShape Id="5a0d7cfe-7e60-4c83-9332-9cec311fec32" absoluteBounds="3.075, 1, 0.15, 7" visible="true">
+      <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+      <relativeChildShapes>
+        <dotNetLifelineHeadShape Id="387d83a7-1319-49dd-a8d4-98bba67916af" absoluteBounds="2.6500000000000004, 0.6, 1, 0.4" customColor="184, 204, 215">
+          <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+          <relativeChildShapes />
+        </dotNetLifelineHeadShape>
+        <lifelineHoverShape Id="8caa31b3-12ec-4477-b65f-918ec7e255c7" absoluteBounds="3.075, 1, 0, 7">
+          <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+        </lifelineHoverShape>
+        <dotNetExecutionSpecificationShape Id="3b604d6c-3cc3-4afd-8c6a-5f40fe7e4f67" absoluteBounds="3.075, 1.6, 0.125, 0.55000000000000027" customColor="184, 204, 215">
+          <behaviorExecutionSpecificationMoniker Id="14b032b0-22f3-4094-926b-a8ef57695031" LastKnownName="BehaviorExecutionSpecification" />
+        </dotNetExecutionSpecificationShape>
+        <dotNetExecutionSpecificationShape Id="a9b93bef-bc7d-4d29-9066-1a62ae39559f" absoluteBounds="3.075, 2.45, 0.125, 0.55" customColor="184, 204, 215">
+          <behaviorExecutionSpecificationMoniker Id="f8cc1818-e50c-435e-bdb5-5be8b3561949" LastKnownName="BehaviorExecutionSpecification" />
+        </dotNetExecutionSpecificationShape>
+      </relativeChildShapes>
+    </lifelineShape>
+    <lostFoundMessageConnector edgePoints="[(0.2 : 1.3); (1.025 : 1.3)]" fixedFrom="Caller" fixedTo="Caller" TargetRelationshipDomainClassId="e24617ce-6c7e-4c7d-802a-63014f02e313" customColor="Black" visible="true" messageId="00000000-0000-0000-0000-000000000000">
+      <relativeChildShapes />
+      <nodes>
+        <lostFoundTargetShapeMoniker Id="d43e24d1-5b21-4cd5-8ac9-9d0db284bf44" />
+        <dotNetExecutionSpecificationShapeMoniker Id="a33b1434-0084-49e9-a578-cec9179bd8cf" />
+      </nodes>
+    </lostFoundMessageConnector>
+    <createMessageConnector edgePoints="[(1.15 : 1.6); (3.075 : 1.6)]" fixedFrom="Caller" fixedTo="Caller" TargetRelationshipDomainClassId="e24617ce-6c7e-4c7d-802a-63014f02e313" customColor="Black" visible="true" messageId="00000000-0000-0000-0000-000000000000">
+      <relativeChildShapes />
+      <nodes>
+        <dotNetExecutionSpecificationShapeMoniker Id="a33b1434-0084-49e9-a578-cec9179bd8cf" />
+        <dotNetExecutionSpecificationShapeMoniker Id="3b604d6c-3cc3-4afd-8c6a-5f40fe7e4f67" />
+      </nodes>
+    </createMessageConnector>
+    <returnMessageConnector edgePoints="[(3.075 : 2.15); (1.15 : 2.15)]" fixedFrom="Caller" fixedTo="Caller" TargetRelationshipDomainClassId="e24617ce-6c7e-4c7d-802a-63014f02e313" customColor="Black" visible="true" messageId="00000000-0000-0000-0000-000000000000">
+      <relativeChildShapes />
+      <nodes>
+        <dotNetExecutionSpecificationShapeMoniker Id="3b604d6c-3cc3-4afd-8c6a-5f40fe7e4f67" />
+        <dotNetExecutionSpecificationShapeMoniker Id="a33b1434-0084-49e9-a578-cec9179bd8cf" />
+      </nodes>
+    </returnMessageConnector>
+    <syncMessageConnector edgePoints="[(1.15 : 2.45); (3.075 : 2.45)]" fixedFrom="Caller" fixedTo="Caller" TargetRelationshipDomainClassId="e24617ce-6c7e-4c7d-802a-63014f02e313" customColor="Black" visible="true" messageId="00000000-0000-0000-0000-000000000000">
+      <relativeChildShapes />
+      <nodes>
+        <dotNetExecutionSpecificationShapeMoniker Id="a33b1434-0084-49e9-a578-cec9179bd8cf" />
+        <dotNetExecutionSpecificationShapeMoniker Id="a9b93bef-bc7d-4d29-9066-1a62ae39559f" />
+      </nodes>
+    </syncMessageConnector>
+    <returnMessageConnector edgePoints="[(3.075 : 3); (1.15 : 3)]" fixedFrom="Caller" fixedTo="Caller" TargetRelationshipDomainClassId="e24617ce-6c7e-4c7d-802a-63014f02e313" customColor="Black" visible="true" messageId="00000000-0000-0000-0000-000000000000">
+      <relativeChildShapes />
+      <nodes>
+        <dotNetExecutionSpecificationShapeMoniker Id="a9b93bef-bc7d-4d29-9066-1a62ae39559f" />
+        <dotNetExecutionSpecificationShapeMoniker Id="a33b1434-0084-49e9-a578-cec9179bd8cf" />
+      </nodes>
+    </returnMessageConnector>
+  </nestedChildShapes>
+</sequenceDesignerDiagram>

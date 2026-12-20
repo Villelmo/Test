@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SequenceDesignerModel xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" xmlns:dm1="http://schemas.microsoft.com/dsltools/Kernel" xmlns:dm2="http://schemas.microsoft.com/dsltools/Component" xmlns:dm3="http://schemas.microsoft.com/dsltools/Activity" xmlns:dm4="http://schemas.microsoft.com/dsltools/Interaction" xmlns:dm5="http://schemas.microsoft.com/dsltools/UseCase" xmlns:dm6="http://schemas.microsoft.com/dsltools/UmlModelLibrary" xmlns:dm7="http://schemas.microsoft.com/dsltools/UmlDiagrams" dslVersion="1.0.0.0" Id="bdb26807-9551-41d9-8a52-fd0ba43a36aa" name="Program_Main" mode="DotNet" xmlns="http://schemas.microsoft.com/VisualStudio/TeamArchitect/SequenceDesigner">
+  <packagedElements>
+    <packageHasNamedElement>
+      <interaction Id="95cc46a7-d718-43f5-b3f5-9fcd9f4c85d6" name="Program_Main" collapseFragmentsFlag="false" isActiveClass="false" isAbstract="false" isLeaf="false" isReentrant="false">
+        <fragments>
+          <behaviorExecutionSpecification Id="27d568c2-3c8a-4fe2-b890-3b12d3b40c38" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="a6f57fef-5fa2-4560-91ee-02152a3ef6c4" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="73d50db3-7ea9-42a1-950e-0b76fe9d9689" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="83794997-7aaf-4f8e-9b25-4f8af4d302be" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="4c69a300-3124-4600-b90e-f89631d9a0de" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="aec4ef82-88b2-410f-9986-64cecd2619e2" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="90739b2b-9363-4202-8968-379d8e0cd0d5" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="4ea18e94-16d8-4ab4-a280-771964bce58f" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="73d50db3-7ea9-42a1-950e-0b76fe9d9689" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="5ea53dc7-4548-4573-a5c7-ae371610fcdf" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="83794997-7aaf-4f8e-9b25-4f8af4d302be" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <lostFoundTarget Id="99f09f26-a44e-415b-b94d-529ee8c25c68" name="LostFoundTarget" />
+          <behaviorExecutionSpecification Id="14b032b0-22f3-4094-926b-a8ef57695031" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="022cbc05-fc4d-4a67-b6ea-c1e27356eb64" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="a91a39b9-3c78-4070-9aa0-c73a8d03f75c" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="66a2a736-270c-47b8-a202-4d1b1df4374c" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="9edd098f-6239-48b9-a34a-1981e10f8b89" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="a91a39b9-3c78-4070-9aa0-c73a8d03f75c" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="7082602f-c04c-42d5-8050-7018042603a4" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="4c69a300-3124-4600-b90e-f89631d9a0de" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="66a2a736-270c-47b8-a202-4d1b1df4374c" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="9edd098f-6239-48b9-a34a-1981e10f8b89" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="aec4ef82-88b2-410f-9986-64cecd2619e2" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="022cbc05-fc4d-4a67-b6ea-c1e27356eb64" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="f14a04e1-63d4-48fe-b22c-5a1f58a5d60b" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <behaviorExecutionSpecification Id="f8cc1818-e50c-435e-bdb5-5be8b3561949" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="f018b3a1-8429-4001-b8d3-6dbe689e912a" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="1e017352-f644-4505-b723-83db00086146" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="33c3d76d-b72d-4e3c-8dfc-aaa1bc66dbcf" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="269726f9-1ba2-4132-836c-6223c68dde97" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="1e017352-f644-4505-b723-83db00086146" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="2fdf9bb8-98d6-46fa-9100-82f05ea87ff0" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="90739b2b-9363-4202-8968-379d8e0cd0d5" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="33c3d76d-b72d-4e3c-8dfc-aaa1bc66dbcf" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="269726f9-1ba2-4132-836c-6223c68dde97" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="4ea18e94-16d8-4ab4-a280-771964bce58f" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="f018b3a1-8429-4001-b8d3-6dbe689e912a" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="c6a54644-38ff-428a-b4b8-3c696df01684" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" LastKnownName="t : Time" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="a6f57fef-5fa2-4560-91ee-02152a3ef6c4" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="02ccfbb6-89d2-4704-9aec-afc5304ec119" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" LastKnownName="Program" />
+            </covered>
+          </executionOccurrenceSpecification>
+        </fragments>
+        <lifelines>
+          <lifeline Id="62317f35-6623-4e24-b1e3-94b8a0bc64f5" name="Program" isActor="false" lifelineDisplayName="Program" referencedType="Test‎.Program">
+            <referencesInternal>
+              <reference Id="df724b08-3525-481c-adee-4ad6588fe74a" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Test)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Program)&quot;)" tag="DGQL" />
+              <reference Id="c57f11fa-953f-4339-9b42-11003499c48c" handle="(Assembly=&quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&quot; Namespace=Test Type=Program)" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="73d50db3-7ea9-42a1-950e-0b76fe9d9689" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="a6f57fef-5fa2-4560-91ee-02152a3ef6c4" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+          <lifeline Id="c32c0e2d-d2bb-47ea-bd6f-ff7df4ad4648" name="t : Time" isActor="false" lifelineDisplayName="t : Time" referencedInstance="(Assembly=&quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&quot; Namespace=Test Type=Time ObjectInstance=&quot;Object instance 5&quot;)" referencedType="Test‎.Time">
+            <referencesInternal>
+              <reference Id="151aa8f1-b2a6-456a-8dda-b89a61a2db43" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Test)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Time)&quot;)" tag="DGQL" />
+              <reference Id="70b452ec-8a81-44f2-ae20-6e9cf3adf83b" handle="(Assembly=&quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&quot; Namespace=Test Type=Time)" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="a91a39b9-3c78-4070-9aa0-c73a8d03f75c" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="022cbc05-fc4d-4a67-b6ea-c1e27356eb64" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="1e017352-f644-4505-b723-83db00086146" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="f018b3a1-8429-4001-b8d3-6dbe689e912a" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+        </lifelines>
+        <messages>
+          <message Id="e51f2243-b83d-4238-98ff-9823db35e054" name="Main" messageKind="Found" messageSort="AsynchCall" createSelfMessage="false">
+            <referencesInternal>
+              <reference Id="11dbed74-4f6a-452e-9599-1eb8c3d0794d" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Test)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Program)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Program Member=(Name=Main OverloadingParameters=[(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=(Name=String ArrayRank=1 ParentType=String))]))&quot;)" tag="DGQL" />
+              <reference Id="493562e7-c904-477d-9fbb-0aa5068efade" handle="(Assembly=&quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&quot; Namespace=Test Type=Program Member=(Name=Main OverloadingParameters=[(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=(Name=String ArrayRank=1 ParentType=String))]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <lostFoundTargetMoniker Id="99f09f26-a44e-415b-b94d-529ee8c25c68" LastKnownName="LostFoundTarget" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="83794997-7aaf-4f8e-9b25-4f8af4d302be" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="e8c638a5-d504-4939-a358-20284be27909" name="Create Time" messageKind="Complete" messageSort="CreateMessage" createSelfMessage="false" signatureText="new Time(currentTime)">
+            <referencesInternal>
+              <reference Id="1b326945-1884-489d-830a-0b26cfb523fc" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Test)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Time)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Time Member=(Name=.ctor OverloadingParameters=[(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=DateTime)]))&quot;)" tag="DGQL" />
+              <reference Id="2a51d5d0-c544-4356-a724-d4a055cdf0f9" handle="(Assembly=&quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&quot; Namespace=Test Type=Time Member=(Name=.ctor OverloadingParameters=[(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=DateTime)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="4c69a300-3124-4600-b90e-f89631d9a0de" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="66a2a736-270c-47b8-a202-4d1b1df4374c" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="737f4bde-deeb-4c90-a314-ac48e5a42ec6" name="&lt;&lt;return&gt;&gt;" messageKind="Complete" messageSort="Reply" createSelfMessage="false">
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="9edd098f-6239-48b9-a34a-1981e10f8b89" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="aec4ef82-88b2-410f-9986-64cecd2619e2" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="5fb9bf62-26c8-4862-9065-2aa51ac86e75" name="GetTime" messageKind="Complete" messageSort="SynchCall" createSelfMessage="false" signatureText="t.GetTime(theHour, theMinute, theSecond)">
+            <referencesInternal>
+              <reference Id="deab5c85-e30b-43f6-a638-86bae6304402" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Test)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Time)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&amp;quot; Namespace=Test Type=Time Member=(Name=GetTime OverloadingParameters=[(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=Int32),(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=Int32),(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=Int32)]))&quot;)" tag="DGQL" />
+              <reference Id="e1eecf7b-b3b8-461d-ae6e-2c4b76c3b441" handle="(Assembly=&quot;$(f1e7dd2b-766e-4c75-99d0-385c1eaea61e.OutputPathUri)&quot; Namespace=Test Type=Time Member=(Name=GetTime OverloadingParameters=[(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=Int32),(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=Int32),(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=Int32)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="90739b2b-9363-4202-8968-379d8e0cd0d5" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="33c3d76d-b72d-4e3c-8dfc-aaa1bc66dbcf" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="a209f14c-6a4e-4dcf-9ed8-c5555e9de080" name="&lt;&lt;return&gt;&gt;" messageKind="Complete" messageSort="Reply" createSelfMessage="false">
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="269726f9-1ba2-4132-836c-6223c68dde97" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="4ea18e94-16d8-4ab4-a280-771964bce58f" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+        </messages>
+      </interaction>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="5ea53dc7-4548-4573-a5c7-ae371610fcdf" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="02ccfbb6-89d2-4704-9aec-afc5304ec119" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="7082602f-c04c-42d5-8050-7018042603a4" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="f14a04e1-63d4-48fe-b22c-5a1f58a5d60b" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="2fdf9bb8-98d6-46fa-9100-82f05ea87ff0" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="c6a54644-38ff-428a-b4b8-3c696df01684" name="ExecutionEvent" />
+    </packageHasNamedElement>
+  </packagedElements>
+</SequenceDesignerModel>
